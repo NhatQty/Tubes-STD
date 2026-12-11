@@ -1,4 +1,4 @@
-// queue.cpp - Implementasi Queue FIFO dengan linked list (tanpa std::queue / std::vector)
+// queue.cpp - Implementasi Queue FIFO dengan linked list 
 #include <iostream>
 #include "queue.h"
 
@@ -10,7 +10,7 @@ void initQueue(QueueMonster &q) {
     q.jumlah = 0;
 }
 
-bool isEmptyQueue(QueueMonster q) {
+bool isEmptyQueue(const QueueMonster &q) {
     return q.head == NULL;
 }
 
@@ -42,7 +42,15 @@ bool dequeue(QueueMonster &q, Monster &keluar) {
     return true;
 }
 
-void tampilAntrean(QueueMonster q) {
+bool peek(const QueueMonster &q, Monster &depan) {
+    if (q.head == NULL) {
+        return false;
+    }
+    depan = q.head->info;              // hanya menyalin isi, node tidak dilepas
+    return true;
+}
+
+void tampilAntrean(const QueueMonster &q) {
     if (q.head == NULL) {
         cout << "Antrean kosong.\n";
         return;
