@@ -198,7 +198,21 @@ HasilStage mulaiStageWave(Player &p, int tingkat, TipeStage tipe, bool farming) 
     spawnWave(q, tingkat, adaBoss);
     tampilAntrean(q);
 
-    while (!isEmptyQueue(q)) {
+       while (!isEmptyQueue(q)) {
+        Monster depan;
+        if (peek(q, depan)) {
+            Weapon w = p.senjata[p.aktif];
+            string ket = "netral";
+            if (unggul(w.elemen, depan.elemen)) {
+                ket = "unggul";
+            } else if (unggul(depan.elemen, w.elemen)) {
+                ket = "lemah";
+            }
+            cout << "\nDepan: " << depan.nama << " [" << namaElemen(depan.elemen)
+                 << "] HP " << depan.hp << " DMG " << depan.damage
+                 << " | " << w.nama << " (" << ket << ", "
+                 << hitungDamage(w, depan.elemen) << " dmg/serangan)\n";
+        }
         cout << "\n1. Lawan monster depan  2. Tukar senjata  3. Lihat antrean  4. Status\n";
         int pil;
         if (!bacaInt("Pilihan: ", pil)) {

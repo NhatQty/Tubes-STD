@@ -1,0 +1,40 @@
+# depslib dependency file v1.0
+1797072585 source:c:\project code rasyid\strukdat\tubes_std\game.cpp
+	<iostream>
+	<cstdlib>
+	"game.h"
+
+1796989281 c:\project code rasyid\strukdat\tubes_std\game.h
+	"types.h"
+	"queue.h"
+
+1796989285 c:\project code rasyid\strukdat\tubes_std\types.h
+	<string>
+
+1796993814 c:\project code rasyid\strukdat\tubes_std\queue.h
+	"types.h"
+
+1797033278 source:c:\project code rasyid\strukdat\tubes_std\graph.cpp
+	<iostream>
+	<climits>
+	"graph.h"
+	"game.h"
+
+1797033278 c:\project code rasyid\strukdat\tubes_std\graph.h
+	"types.h"
+
+1797033278 source:c:\project code rasyid\strukdat\tubes_std\main.cpp
+	<iostream>
+	<cstdlib>
+	<ctime>
+	"types.h"
+	"game.h"
+	"graph.h"
+
+1796993902 source:c:\project code rasyid\strukdat\tubes_std\queue.cpp
+	<iostream>
+	"queue.h"
+
+1796993621 source:c:\project code rasyid\strukdat\tubes_std\types.cpp
+	"types.h"
+
