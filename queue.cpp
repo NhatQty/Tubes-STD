@@ -1,4 +1,4 @@
-// queue.cpp - Implementasi Queue FIFO dengan linked list 
+
 #include <iostream>
 #include "queue.h"
 
@@ -19,9 +19,9 @@ void enqueue(QueueMonster &q, Monster m) {
     baru->info = m;
     baru->next = NULL;
     if (q.tail == NULL) {
-        q.head = baru;             // antrean kosong: node baru jadi head sekaligus tail
+        q.head = baru;             
     } else {
-        q.tail->next = baru;       // sambung di belakang tail lama
+        q.tail->next = baru;      
     }
     q.tail = baru;
     q.jumlah++;
@@ -35,7 +35,7 @@ bool dequeue(QueueMonster &q, Monster &keluar) {
     keluar = hapus->info;
     q.head = hapus->next;
     if (q.head == NULL) {
-        q.tail = NULL;             // antrean jadi kosong: tail ikut dikosongkan
+        q.tail = NULL;           
     }
     delete hapus;
     q.jumlah--;
@@ -46,7 +46,7 @@ bool peek(const QueueMonster &q, Monster &depan) {
     if (q.head == NULL) {
         return false;
     }
-    depan = q.head->info;              // hanya menyalin isi, node tidak dilepas
+    depan = q.head->info;             
     return true;
 }
 
@@ -70,6 +70,5 @@ void tampilAntrean(const QueueMonster &q) {
 void kosongkanQueue(QueueMonster &q) {
     Monster buang;
     while (dequeue(q, buang)) {
-        // dequeue terus sampai antrean kosong
     }
 }
