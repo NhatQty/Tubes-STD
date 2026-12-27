@@ -1,4 +1,4 @@
-// queue.h - Queue monster (struktur LINIER) berbasis linked list dengan head & tail
+
 #ifndef QUEUE_H
 #define QUEUE_H
 
@@ -10,20 +10,18 @@ struct NodeMonster {
 };
 
 struct QueueMonster {
-    NodeMonster *head;   // depan: monster yang dilawan berikutnya
-    NodeMonster *tail;   // belakang: tempat enqueue
+    NodeMonster *head;
+    NodeMonster *tail;
     int jumlah;
 };
 
-// ---- Operasi primitif ----
-void initQueue(QueueMonster &q);                   // O(1)
-bool isEmptyQueue(const QueueMonster &q);          // O(1)
-void enqueue(QueueMonster &q, Monster m);          // O(1)
-bool dequeue(QueueMonster &q, Monster &keluar);    // O(1), false jika kosong
-void tampilAntrean(const QueueMonster &q);         // O(n), dari depan ke belakang
-bool peek(const QueueMonster &q, Monster &depan);  // O(1), lihat depan TANPA mengeluarkan; false jika kosong
+void initQueue(QueueMonster &q);
+bool isEmptyQueue(const QueueMonster &q);
+void enqueue(QueueMonster &q, Monster m);
+bool dequeue(QueueMonster &q, Monster &keluar);
+void tampilAntrean(const QueueMonster &q);
+bool peek(const QueueMonster &q, Monster &depan);
 
-// ---- Operasi pendukung ----
-void kosongkanQueue(QueueMonster &q);              // O(n), dequeue sampai kosong
+void kosongkanQueue(QueueMonster &q);
 
 #endif
