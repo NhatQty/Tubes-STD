@@ -1,4 +1,3 @@
-// main.cpp - Integrasi Realm Map (Graph), Stage Wave (Queue), dan progres pemain
 #include <iostream>
 #include <cstdlib>
 #include <ctime>
