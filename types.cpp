@@ -1,4 +1,3 @@
-// types.cpp - Isi fungsi pembantu untuk tipe bentukan di types.h
 #include "types.h"
 
 Monster buatMonster(string nama, Elemen elemen, int hp, int damage, int bobot) {
@@ -16,7 +15,7 @@ Weapon buatWeapon(string nama, Elemen elemen, int damageDasar) {
     w.nama = nama;
     w.elemen = elemen;
     w.damageDasar = damageDasar;
-    w.level = 1;                       // level awal selalu 1
+    w.level = 1;                       
     return w;
 }
 
