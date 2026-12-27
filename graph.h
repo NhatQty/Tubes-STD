@@ -1,4 +1,3 @@
-// graph.h - ADT Graph berbobot untuk Realm Map (adjacency list)
 #ifndef GRAPH_H
 #define GRAPH_H
 
